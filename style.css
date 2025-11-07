@@ -1,0 +1,83 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f2f6fc;
+  color: #222;
+  margin: 0;
+  text-align:center
+}
+
+header {
+  background-color: #0056ff;
+  color: #fff;
+  padding: 40px 0;
+  border-radius: 0 0 30px 30px;
+  box-shadow: 0 4px 10px rgba(223, 17, 17, 0.1);
+}
+
+main {
+  padding: 30px;
+}
+
+h2 {
+  color: #0056ff;
+  margin-top: 30px;
+}
+
+img {
+  margin-top: 15px;
+  border-radius: 15px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.link-card {
+  background-color: #0056ff;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+
+}
+
+
+ #say-hi {
+  text-align: center;
+  margin: 40px 0;
+  background: #f8f9ff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+#hiButton {
+  background-color: #ff6b00;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#hiButton:hover {
+  background-color: #e55a00;
+  transform: scale(1.05);
+}
+
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #555;
+}
